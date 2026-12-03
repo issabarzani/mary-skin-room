@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ckb" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mary Skin Room — 3 Samples</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;1,6..96,400&family=Noto+Sans:wght@400;600;700&family=Noto+Kufi+Arabic:wght@500;600;700;800&family=Noto+Naskh+Arabic:wght@500;600;700&family=Noto+Sans+Arabic:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a calm presentation to the client — her new mark first, then three doors
+   IDEA: a brand board: the logo shown like a sign on the clinic door, then live previews of each version
+   PICTURE: the arched-room diamond mark large, in three colourways
+   COLOUR and TYPE: pearl white and rose-clay #8C4A5A; Bodoni Moda (Latin) + Noto Sans / Noto Naskh Arabic
+   LAYOUT: logo board, references, three preview cards, Bazho footer */
+:root{color-scheme:light dark;--bg:light-dark(#FBF8F6,#141012);--ink:light-dark(#2A1F24,#F3E9EC);--mut:light-dark(#76656B,#B6A4AA);--line:light-dark(#E8DCD8,#33282D);--rose:light-dark(#8C4A5A,#E4A9B6);--pearl:light-dark(#F3EAE7,#1F181B)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 'Noto Sans Arabic','Noto Sans',sans-serif}
+.wrap{max-width:1240px;margin:auto;padding:clamp(28px,5vw,64px) max(4vw,16px)}
+h1,h2{font-family:'Noto Naskh Arabic','Bodoni Moda',serif;font-weight:700;line-height:1.4;margin:0}
+h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:8px}
+.lead{color:var(--mut);max-width:64ch;margin:0}
+.board{display:grid;grid-template-columns:1.3fr 1fr;gap:16px;margin-bottom:56px}
+.main{background:var(--pearl);border-radius:28px;padding:clamp(28px,5vw,60px);display:grid;justify-items:center;text-align:center;color:var(--rose)}
+.main svg{width:clamp(110px,14vw,160px);height:auto}
+.wm{font:500 clamp(38px,5vw,60px)/1 'Bodoni Moda',serif;color:var(--ink);margin-top:18px;direction:ltr}
+.wm i{font-weight:400;color:var(--rose)}
+.ku{font:700 24px 'Noto Naskh Arabic';color:var(--ink);margin-top:10px}
+.sub{color:var(--mut);font-size:14px;direction:ltr;letter-spacing:.3em;margin-top:6px}
+.alts{display:grid;grid-template-rows:1fr 1fr;gap:16px}
+.alt{border-radius:28px;display:flex;align-items:center;justify-content:center;gap:16px;padding:24px}
+.alt svg{width:60px;height:80px}.alt b{font:500 28px 'Bodoni Moda',serif;direction:ltr}
+.a1{background:#8C4A5A;color:#FBEFF1}.a2{background:#17100E;color:#FF8A6E}.a2 b{color:#F4E7DF}
+.sw{display:flex;gap:8px;justify-content:center;margin-top:22px}.sw i{width:34px;height:34px;border-radius:50%;border:1px solid var(--line)}
+.why{color:var(--mut);font-size:15px;max-width:52ch;margin-top:18px}
+@media(max-width:820px){.board{grid-template-columns:1fr}}
+.refs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin:22px 0 56px}
+.refs div{border:1px solid var(--line);border-radius:18px;padding:16px;font-size:14px;color:var(--mut)}
+.refs b{display:block;color:var(--ink);font-size:16px;direction:ltr;text-align:start}
+.refs a{color:var(--rose)}.refs small{display:block;direction:ltr;text-align:start;font-size:12.5px;margin-bottom:4px}
+@media(max-width:980px){.refs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:22px}
+@media(max-width:900px){.grid{grid-template-columns:1fr}}
+a.card{display:block;text-decoration:none;color:inherit;border:1px solid var(--line);border-radius:20px;overflow:hidden;background:var(--bg);transition:transform .25s,box-shadow .25s}
+a.card:hover{transform:translateY(-4px);box-shadow:0 20px 40px rgba(0,0,0,.12)}
+.pv{position:relative;aspect-ratio:16/11;overflow:hidden;background:var(--c)}
+.pv iframe{position:absolute;top:0;left:0;width:1280px;height:880px;border:0;transform-origin:0 0;pointer-events:none}
+[dir=rtl] .pv iframe{left:auto;right:0;transform-origin:100% 0}
+.in{padding:18px 20px 22px}
+.in b{display:flex;align-items:center;gap:10px;font-size:20px}.in b i{width:14px;height:14px;border-radius:50%;background:var(--c)}
+.in p{margin:6px 0 0;color:var(--mut);font-size:15px}
+.in small{display:block;margin-top:6px;color:var(--mut);direction:ltr;text-align:start}
+footer{border-top:1px solid var(--line);margin-top:44px;padding-top:20px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;color:var(--mut);font-size:14px}
+.bz{display:inline-flex;align-items:center;gap:10px;color:inherit;text-decoration:none;direction:ltr}.bz img{height:26px;filter:light-dark(none,brightness(0) invert(1))}
+bdi{white-space:nowrap}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="board">
+    <div class="main">
+      <span id="m0"></span>
+      <div class="wm">Mary <i>Skin Room</i></div>
+      <div class="ku">ماری سکین ڕووم</div>
+      <div class="sub">DIAMOND SKIN · BY MARYAM</div>
+      <div class="sw"><i style="background:#8C4A5A"></i><i style="background:#F3EAE7"></i><i style="background:#2A1F24"></i><i style="background:linear-gradient(135deg,#F7D9DE,#DCD3F5,#CDEDE5)"></i></div>
+      <p class="why">لۆگۆکە: دەرگایەکی کەوانەیی (ژوورەکە) و ئەڵماسێک لە ناویدا (<bdi dir="ltr">Diamond Skin</bdi>)، کە هێڵەکانی سەرەوەی پیتی M دروست دەکەن بۆ ماری. ئەستێرە بچووکەکە درەوشانەوەی پێستە.</p>
+    </div>
+    <div class="alts">
+      <div class="alt a1"><span id="m1"></span><b>Mary Skin Room</b></div>
+      <div class="alt a2"><span id="m2"></span><b>Mary Skin Room</b></div>
+    </div>
+  </div>
+
+  <h2>ئەو ٥ ماڵپەڕەی بوونە پێوەر</h2>
+  <p class="lead">لە جوانترین ماڵپەڕەکانی کلینیکی پێست لە جیهاندا، هەر یەکەیان خاڵێکی بەهێزی هەیە؛ هەر سێ نموونەکە ئەو خاڵانە کۆدەکەنەوە و بە وێنە ڕاستەقینەکانی ماری دروست کراون.</p>
+  <div class="refs">
+    <div><b>Hi Skin</b><small dir="ltr">Awwwards · Site of the Day</small>فەیشیاڵ و پێست بۆ هەمووان، ڕەنگی گەرم و یاریکەر. <a href="https://www.awwwards.com/sites/hi-skin" target="_blank" rel="noopener">بینین</a></div>
+    <div><b>Royal Clinic</b><small dir="ltr">Awwwards · Honorable Mention</small>کلینیکی جوانکاری بە شێوازی تاریک و لوکس. <a href="https://www.awwwards.com/sites/royal-clinic" target="_blank" rel="noopener">بینین</a></div>
+    <div><b>Glowbar</b>پڕ ڕەنگ و درەوشاوە، «Glow» ـی فەیشیاڵەکان نیشان دەدات. <a href="https://www.glowbar.com" target="_blank" rel="noopener">بینین</a></div>
+    <div><b>Glasskin</b>ستۆدیۆی فەیشیاڵ: وێنەی پرۆفیشناڵ، نۆرەگرتن لە مۆبایلەوە بە ئاسانی.</div>
+    <div><b>Shani Darden</b>ئێستیتیشنی ناودار: سادە، سپی، ئەنجامی چارەسەر لە پێشەوە. <a href="https://shanidarden.com" target="_blank" rel="noopener">بینین</a></div>
+  </div>
+
+  <h2>سێ نموونە بۆ ماری</h2>
+  <p class="lead">هەر سێکیان: کوردی، عەرەبی و ئینگلیزی؛ ٨ چارەسەر لە پۆستەکانی خۆی؛ پێش و دوای ڕاستەقینە کە بە ڕاکێشان بەراورد دەکرێن؛ نۆرەگرتن بە واتساپ <bdi dir="ltr">0750 032 3322</bdi>؛ شوێن: دریم سیتی هەولێر. نرخەکان دانەنراون — دواتر لە ماری وەردەگیرێن.</p>
+  <div class="grid">
+    <a class="card" href="v1/index.html" style="--c:#F3EAE7"><div class="pv"><iframe src="v1/index.html" loading="lazy" tabindex="-1" title="V1"></iframe></div>
+      <div class="in"><b><i></i>١ · پێستی شووشە</b><p>سپی و ئاسمانی وەک دڵۆپ. دڵۆپێکی شووشە بەسەر وێنەکەی ماریدا دەجوڵێت و پێست لە نزیکەوە نیشان دەدات؛ دۆزینەوەی چارەسەر بە پێی کێشەی پێست.</p><small>V1 · Glass Skin — pearl & rose, magnifying glass droplet, concern finder</small></div></a>
+    <a class="card" href="v2/index.html" style="--c:#17100E"><div class="pv"><iframe src="v2/index.html" loading="lazy" tabindex="-1" title="V2"></iframe></div>
+      <div class="in"><b><i></i>٢ · ژووری ئێوارە</b><p>تاریک و لوکس، وەک ژووری چارەسەر بە تیشکی LED. ڕووناکی ژوورەکە دەگۆڕیت (سوور، شین، زەرد، سەوز)؛ ستۆری وەک ئینستاگرامەکەی؛ لیستی چارەسەر بە وێنەی جوڵاو.</p><small>V2 · The Evening Room — dark, LED light switcher, Instagram-style stories</small></div></a>
+    <a class="card" href="v3/index.html" style="--c:#F3A07B"><div class="pv"><iframe src="v3/index.html" loading="lazy" tabindex="-1" title="V3"></iframe></div>
+      <div class="in"><b><i></i>٣ · پلانی پێست</b><p>گەش و هاوچەرخ. کڕیار جۆری پێست و کێشەکانی هەڵدەبژێرێت و پلانێکی سێشن بە سێشن بۆی دروست دەبێت، بە یەک کلیک دەنێردرێت بۆ واتساپی ماری.</p><small>V3 · Skin Plan — apricot bento, live skin-plan builder sent to WhatsApp</small></div></a>
+  </div>
+  <footer><span>Mary Skin Room · diamond skin by Maryam · @mary_skin_room_</span><a class="bz" href="https://bazho.pages.dev" target="_blank" rel="noopener">Powered by <b>BAZHO GROUP</b> <img src="assets/bazho.png" alt="Bazho"></a></footer>
+</div>
+<script>window.MSR_BASE = 'assets/';</script>
+<script src="assets/data.js"></script>
+<script>
+{
+  ['m0','m1','m2'].forEach(id => document.getElementById(id).innerHTML = MSR.mark());
+  const fit = () => document.querySelectorAll('.pv').forEach(p => { p.querySelector('iframe').style.transform = `scale(${p.clientWidth / 1280})`; });
+  new ResizeObserver(fit).observe(document.body); fit();
+}
+</script>
+</body>
+</html>

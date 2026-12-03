@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 160" fill="none" stroke="#8C4A5A" stroke-linejoin="round" stroke-linecap="round">
+  <title>Mary Skin Room</title>
+  <path d="M12 156V62a48 48 0 0 1 96 0v94" stroke-width="3.2"/>
+  <path d="M20 156V64a40 40 0 0 1 80 0v92" stroke-width="1.2" opacity=".55"/>
+  <path d="M39 72h42l15 18-36 46-36-46z" stroke-width="3"/>
+  <path d="M24 90h72M39 72l11 18 10-16 10 16 11-18M50 90l10 46 10-46" stroke-width="2"/>
+  <path d="M80 34l1.8 5.4L87 41l-5.2 1.8L80 48l-1.8-5.2L73 41l5.2-1.6z" fill="#8C4A5A" stroke="none"/>
+</svg>
